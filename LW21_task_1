@@ -28,7 +28,7 @@ void FlightBooking::printStatus()
     
     cout << "Flight " << id << " : " 
               << reserved << "/" << capacity 
-              << " (" << percentage << "%) seats taken" << endl;
+              << " (" << percentage << "%) seats reserved" << endl;
 }
 
 int main() {
